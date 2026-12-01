@@ -45,6 +45,9 @@ ninja.data = [{
           section: "News",},{id: "news-i-have-been-awarded-an-erc-starting-grant-posttenebraslux-to-start-my-group-at-the-university-of-geneva-we-will-study-how-the-first-galaxies-and-agn-reionised-the-universe-directly-in-3d-with-jwst-and-vlt-see-the-unige-press-release-in-french-english",
           title: 'I have been awarded an ERC Starting Grant - PostTenebrasLux - to start...',
           description: "",
+          section: "News",},{id: "news-today-my-erc-project-posttenebraslux-starts-exciting-times-i-will-be-soon-joined-by-2-phd-students-and-1-postdoc-a-dedicated-team-for-observations-of-reionisation-with-jwst-vlt-in-geneva",
+          title: 'Today my ERC project - PostTenebrasLux starts - exciting times! I will be...',
+          description: "",
           section: "News",},{
       id: 'light-theme',
       title: 'Change theme to light',
