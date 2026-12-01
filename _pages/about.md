@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Research & Teaching Fellow, University of Geneva
+subtitle: Assistant Professor, Department of Astronomy, University of Geneva
 
 profile:
   align: right
@@ -29,7 +29,7 @@ latest_posts:
 
 Welcome to my website! I am an astronomer and astrophysicist at the Observatory of Geneva, where I study early galaxy evolution. As a multi-wavelength observer, I use the largest telescopes on the ground and in space (VLT, Keck, ALMA, NOEMA, JWST, HST) to understand how the first galaxies formed, how their central supermassive black holes grow, and how the first sources of light reionised the Universe.
 
-I obtained my PhD at University College London in 2020 (you can find my thesis [here](https://discovery.ucl.ac.uk/id/eprint/10112095/)), followed by a first postdoc at the Max Planck Institute for Astronomy, Heidelberg. Since 2023 I have joined the University of Geneva and the observatory as a Research and Teaching Fellow. In 2026, I obtained an ERC Starting Grant "PostTenebrasLux" that will fund an observational group focussed on Reionisation at the University of Geneva. 
+I obtained my PhD at University College London in 2020 (you can find my thesis [here](https://discovery.ucl.ac.uk/id/eprint/10112095/)), followed by a first postdoc at the Max Planck Institute for Astronomy, Heidelberg. Since 2023 I have joined the University of Geneva and the observatory as a Research and Teaching Fellow. In 2026, I obtained an ERC Starting Grant "PostTenebrasLux" funding an observational group focussed on Reionisation at the University of Geneva where I am now an Assistant Professor. 
 
 You can find my full CV [here](/assets/pdf/CV_RAM.pdf) and my list of publications [here](/publications/) or on [NASA ADS](https://ui.adsabs.harvard.edu/public-libraries/HR6Td7P0QgWAkVnk55VL7Q).
 

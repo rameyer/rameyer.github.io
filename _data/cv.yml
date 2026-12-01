@@ -2,9 +2,9 @@
   type: map
   contents:
     - name: Full Name
-      value: Dr Romain A Meyer
+      value: Prof Romain A Meyer
     - name: Position
-      value : Research and Teaching Fellow, UNIGE
+      value : Assistant Professor, Department of Astronomy, University of Geneva
     - name: Address
       value : Observatoire de Genève, Université de Genève, Chemin Pegasi 51, 1290 Versoix, Switzerland
     - name: Languages
@@ -35,9 +35,16 @@
 - title: Current and Previous Positions
   type: time_table
   contents:
+    - title: Assistant Professor
+      institution: Observatoire de Genève, Université de Genève
+      year: Dec 2026present
+      description:
+        - ERC-funded group on Reionisation 
+        - High-redshift galaxies and reionisation with JWST/ALMA/VLT, and looking towards SKA/ELT/HWO
+
     - title: Research and Teaching Fellow, UNIGE
       institution: Observatoire de Genève, Université de Genève
-      year: 2023 - present
+      year: 2023 - Dec 2026
       description:
         - Member of the group of Prof. Pascal Oesch
         - High-redshift galaxies and reionisation with JWST/ALMA/VLT
@@ -55,10 +62,13 @@
 - title: Awarded PI observing time
   type: nested_list
   contents:
+    - title: ALMA Band 1 - 29.7h (2026)
+      items: 
+        - “Weighing the Cold Molecular Gas Reservoirs of z>5 Radio-Loud Quasars”
     - title: JWST NIRSpec MSA - 108h (2026)
       url: https://www.stsci.edu/jwst/science-execution/program-information?id=11371
       items:
-        - “Mapping Reionisation in 3D in the COSMOS field” (Cycle 5, #11371)
+        - “Mapping Reionisation in 3D in the COSMOS field” (Cycle 5, 11371)
     - title: VLT/FORS2 - 84h (2026)
       items:
         - “Mapping Reionisation in 3D in the COSMOS field” (117.29KC)
@@ -68,7 +78,7 @@
     - title: JWST NIRSpec IFU SURVEY - 236.2h (2025)
       url: https://www.stsci.edu/jwst/science-execution/program-information?id=7208
       items:
-        - “THRIFTY The High-RedshIft FronTier surveY” (Cycle 4, #7208)
+        - “THRIFTY The High-RedshIft FronTier surveY” (Cycle 4, 7208)
     - title: IRAM/NOEMA Band 3 - 30h (2024)
       items:
         - “Characterising the ISM of a z=6.5 post-quasar galaxy” (W24EN)
@@ -81,7 +91,7 @@
     - title: JWST NIRSpec IFU - 10.5h (2022)
       url: https://www.stsci.edu/jwst/science-execution/program-information?id=3767
       items:
-        - “Characterizing the Source of Ionising Photons in the Epoch of Reionization” (#3767)
+        - “Characterizing the Source of Ionising Photons in the Epoch of Reionization” (3767)
     - title: Gemini (DDT) Flamingos-2 - 4.2h (2022)
       items:
         - “Measuring the mass of the SMBHs powering two lensed z ∼ 6 quasars” (DT-2022B-029)
